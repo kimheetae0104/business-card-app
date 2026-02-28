@@ -1,0 +1,9 @@
+{
+  "platforms": ["ios", "tvos", "android", "web"],
+  "ios": {
+    "modules": ["ExpoBusinessCardCoreModule"]
+  },
+  "android": {
+    "modules": ["expo.modules.businesscardcore.ExpoBusinessCardCoreModule"]
+  }
+}

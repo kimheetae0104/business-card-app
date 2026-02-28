@@ -1,0 +1,33 @@
+import React from 'react';
+import { View, Text, StyleSheet } from 'react-native';
+import { colors, sizes } from '@/constants';
+
+const ScanScreen: React.FC = () => {
+  return (
+    <View style={styles.container}>
+      <Text style={styles.title}>Scan Screen</Text>
+      <Text style={styles.subtitle}>TODO: Implement camera & OCR</Text>
+    </View>
+  );
+};
+
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: colors.background.default,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  title: {
+    fontSize: sizes.fontSize.xxl,
+    fontWeight: 'bold',
+    color: colors.text.primary,
+  },
+  subtitle: {
+    fontSize: sizes.fontSize.md,
+    color: colors.text.secondary,
+    marginTop: sizes.spacing.sm,
+  },
+});
+
+export default ScanScreen;
